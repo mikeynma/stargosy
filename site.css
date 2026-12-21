@@ -130,3 +130,9 @@ main > section { padding: 80px 0 0; }
 kbd { display: inline-block; min-width: 1.6em; padding: 1px 6px; border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 5px; background: var(--bg); font: 600 0.75rem/1.5 ui-monospace, monospace; text-align: center; color: var(--primary); }
 code { font: 0.85em ui-monospace, monospace; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
 @media (max-width: 860px) { .download { grid-template-columns: 1fr; padding: 24px; gap: 24px; } }
+
+/* the link back to the hub, above the header on every page */
+.hubbar { border-bottom: 1px solid var(--border); font-size: 0.875rem; line-height: 20px; }
+.hubbar a { display: inline-block; padding: 10px 0; color: var(--muted); text-decoration: none; }
+.hubbar a:hover { color: var(--fg); text-decoration: underline; }
+@media print { .hubbar { display: none; } }
