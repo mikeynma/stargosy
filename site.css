@@ -136,3 +136,9 @@ code { font: 0.85em ui-monospace, monospace; background: var(--bg); border: 1px 
 .hubbar a { display: inline-block; padding: 10px 0; color: var(--muted); text-decoration: none; }
 .hubbar a:hover { color: var(--fg); text-decoration: underline; }
 @media print { .hubbar { display: none; } }
+.made pre { margin: 14px 0; padding: 14px; font-size: 0.85rem; line-height: 1.45; overflow-x: auto; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; }
+.made pre code { border: 0; padding: 0; background: none; font-size: 1em; }
+.made p + p { margin-top: 10px; }
+.made figure { margin: 14px 0; }
+.made figure img { max-width: 100%; height: auto; image-rendering: pixelated; border-radius: 4px; }
+.made figcaption { color: var(--muted); font-size: 0.85rem; }
